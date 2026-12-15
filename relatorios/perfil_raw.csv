@@ -1,0 +1,5 @@
+tabela,linhas,colunas,nulos_python,campos_vazios,somente_espacos,duplicatas_completas
+customers,99441,5,0,0,0,0
+orders,99441,8,0,4908,0,0
+order_items,112650,7,0,0,0,0
+payments,103886,5,0,0,0,0
